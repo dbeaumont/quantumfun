@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" fill="none">
+  <style>
+    text { font-family: 'JetBrains Mono', monospace; fill: #F0F4FF; }
+    .wire { stroke: #64748B; stroke-width: 2; }
+    .gate { fill: #1E2640; stroke: #A855F7; stroke-width: 2; rx: 8; }
+    .cnot-ctrl { fill: #00D4FF; }
+    .cnot-target { stroke: #00D4FF; stroke-width: 2; fill: none; }
+    .cnot-line { stroke: #00D4FF; stroke-width: 2; }
+    .label { font-size: 13px; fill: #94A3B8; }
+    .state { font-size: 16px; fill: #00D4FF; }
+    .gate-text { font-size: 22px; font-weight: bold; fill: #A855F7; }
+    .measure { fill: #1E2640; stroke: #FBBF24; stroke-width: 2; rx: 8; }
+    .measure-text { font-size: 16px; fill: #FBBF24; }
+    .step { font-size: 11px; fill: #34D399; }
+  </style>
+  <!-- Step labels -->
+  <text x="80" y="20" class="step" text-anchor="middle">Etape 1</text>
+  <text x="190" y="20" class="step" text-anchor="middle">Etape 2</text>
+  <text x="340" y="20" class="step" text-anchor="middle">Etape 3</text>
+  <!-- Qubit labels -->
+  <text x="15" y="75" class="state">|0⟩</text>
+  <text x="15" y="145" class="state">|0⟩</text>
+  <!-- Wires -->
+  <line x1="40" y1="70" x2="530" y2="70" class="wire"/>
+  <line x1="40" y1="140" x2="530" y2="140" class="wire"/>
+  <!-- Hadamard -->
+  <rect x="55" y="45" width="50" height="50" class="gate"/>
+  <text x="80" y="78" class="gate-text" text-anchor="middle">H</text>
+  <!-- CNOT -->
+  <circle cx="190" cy="70" r="7" class="cnot-ctrl"/>
+  <line x1="190" y1="77" x2="190" y2="125" class="cnot-line"/>
+  <circle cx="190" cy="140" r="15" class="cnot-target"/>
+  <line x1="175" y1="140" x2="205" y2="140" class="cnot-line"/>
+  <line x1="190" y1="125" x2="190" y2="155" class="cnot-line"/>
+  <!-- State labels -->
+  <text x="260" y="65" class="label">Etat de Bell :</text>
+  <text x="260" y="85" class="state" font-size="14">(|00⟩ + |11⟩)/√2</text>
+  <!-- Measurement -->
+  <rect x="370" y="45" width="50" height="50" class="measure"/>
+  <text x="395" y="78" class="measure-text" text-anchor="middle">M</text>
+  <rect x="370" y="115" width="50" height="50" class="measure"/>
+  <text x="395" y="148" class="measure-text" text-anchor="middle">M</text>
+  <!-- Results -->
+  <text x="450" y="68" class="label">→ 0 ou 1</text>
+  <text x="450" y="85" class="label">(aleatoire)</text>
+  <text x="450" y="138" class="label">→ toujours</text>
+  <text x="450" y="155" class="label">pareil !</text>
+  <!-- Caption -->
+  <text x="280" y="190" class="label" text-anchor="middle" font-size="12">Circuit de creation d'un etat de Bell : H + CNOT + Mesure</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" fill="none">
+  <style>
+    text { font-family: 'Nunito', sans-serif; fill: #F0F4FF; }
+    .label { font-size: 12px; fill: #94A3B8; }
+    .title { font-size: 14px; fill: #F0F4FF; font-weight: bold; }
+    .wire { stroke: #64748B; stroke-width: 2; }
+    .gate { fill: #1E2640; rx: 8; }
+    .code { font-family: 'JetBrains Mono', monospace; }
+  </style>
+  <text x="280" y="22" class="title" text-anchor="middle">Algorithme de Deutsch : classique vs quantique</text>
+  <!-- Classical -->
+  <rect x="20" y="35" width="240" height="95" rx="14" fill="#1E2640" stroke="#EF4444" stroke-width="2"/>
+  <text x="140" y="57" class="title" text-anchor="middle" fill="#EF4444">Approche classique</text>
+  <text x="140" y="78" class="label" text-anchor="middle">f(0) = ? → 1ere evaluation</text>
+  <text x="140" y="95" class="label" text-anchor="middle">f(1) = ? → 2eme evaluation</text>
+  <text x="140" y="118" class="label" text-anchor="middle" fill="#EF4444" font-weight="bold">2 evaluations necessaires</text>
+  <!-- Quantum -->
+  <rect x="300" y="35" width="240" height="95" rx="14" fill="#1E2640" stroke="#34D399" stroke-width="2"/>
+  <text x="420" y="57" class="title" text-anchor="middle" fill="#34D399">Approche quantique</text>
+  <text x="420" y="78" class="label" text-anchor="middle">Superposition de f(0) ET f(1)</text>
+  <text x="420" y="95" class="label" text-anchor="middle">en une seule evaluation !</text>
+  <text x="420" y="118" class="label" text-anchor="middle" fill="#34D399" font-weight="bold">1 seule evaluation !</text>
+  <!-- Circuit -->
+  <text x="280" y="155" class="title" text-anchor="middle">Le circuit :</text>
+  <!-- Wires -->
+  <text x="30" y="190" class="code" font-size="14" fill="#00D4FF">|0⟩</text>
+  <text x="30" y="225" class="code" font-size="14" fill="#00D4FF">|1⟩</text>
+  <line x1="55" y1="185" x2="500" y2="185" class="wire"/>
+  <line x1="55" y1="220" x2="500" y2="220" class="wire"/>
+  <!-- H gates -->
+  <rect x="80" y="168" width="40" height="35" class="gate" stroke="#A855F7" stroke-width="2"/>
+  <text x="100" y="191" text-anchor="middle" fill="#A855F7" font-size="16" font-weight="bold" class="code">H</text>
+  <rect x="80" y="203" width="40" height="35" class="gate" stroke="#A855F7" stroke-width="2"/>
+  <text x="100" y="226" text-anchor="middle" fill="#A855F7" font-size="16" font-weight="bold" class="code">H</text>
+  <!-- Oracle -->
+  <rect x="170" y="168" width="70" height="70" class="gate" stroke="#FBBF24" stroke-width="2"/>
+  <text x="205" y="198" text-anchor="middle" fill="#FBBF24" font-size="14" font-weight="bold">Oracle</text>
+  <text x="205" y="218" text-anchor="middle" fill="#FBBF24" font-size="12">Uf</text>
+  <!-- H gate after -->
+  <rect x="290" y="168" width="40" height="35" class="gate" stroke="#A855F7" stroke-width="2"/>
+  <text x="310" y="191" text-anchor="middle" fill="#A855F7" font-size="16" font-weight="bold" class="code">H</text>
+  <!-- Measurement -->
+  <rect x="380" y="168" width="40" height="35" class="gate" stroke="#FBBF24" stroke-width="2"/>
+  <text x="400" y="191" text-anchor="middle" fill="#FBBF24" font-size="14" font-weight="bold">M</text>
+  <!-- Result -->
+  <text x="440" y="188" class="label" font-size="11">|0⟩ → constante</text>
+  <text x="440" y="205" class="label" font-size="11">|1⟩ → equilibree</text>
+  <text x="280" y="248" class="label" text-anchor="middle" font-size="11">David Deutsch, 1985 — le premier algorithme quantique de l'histoire</text>
+</svg>

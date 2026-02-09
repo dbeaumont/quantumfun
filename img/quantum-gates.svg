@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 220" fill="none">
+  <style>
+    text { font-family: 'JetBrains Mono', monospace; fill: #F0F4FF; }
+    .wire { stroke: #64748B; stroke-width: 2; }
+    .gate { fill: #1E2640; stroke: #00D4FF; stroke-width: 2; rx: 8; }
+    .gate-h { fill: #1E2640; stroke: #A855F7; stroke-width: 2; rx: 8; }
+    .gate-z { fill: #1E2640; stroke: #F472B6; stroke-width: 2; rx: 8; }
+    .label { font-size: 14px; fill: #94A3B8; }
+    .gate-text { font-size: 22px; font-weight: bold; }
+    .state { font-size: 16px; fill: #00D4FF; }
+    .arrow { stroke: #34D399; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+  </style>
+  <defs>
+    <marker id="arrowhead" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#34D399"/>
+    </marker>
+  </defs>
+  <!-- X Gate -->
+  <text x="110" y="25" class="label" text-anchor="middle">Porte X (NOT)</text>
+  <text x="30" y="75" class="state">|0⟩</text>
+  <line x1="55" y1="70" x2="85" y2="70" class="wire"/>
+  <rect x="85" y="45" width="50" height="50" class="gate"/>
+  <text x="110" y="78" class="gate-text" text-anchor="middle" fill="#00D4FF">X</text>
+  <line x1="135" y1="70" x2="165" y2="70" class="wire"/>
+  <text x="175" y="75" class="state">|1⟩</text>
+  <text x="30" y="145" class="state">|1⟩</text>
+  <line x1="55" y1="140" x2="85" y2="140" class="wire"/>
+  <rect x="85" y="115" width="50" height="50" class="gate"/>
+  <text x="110" y="148" class="gate-text" text-anchor="middle" fill="#00D4FF">X</text>
+  <line x1="135" y1="140" x2="165" y2="140" class="wire"/>
+  <text x="175" y="145" class="state">|0⟩</text>
+  <!-- H Gate -->
+  <text x="350" y="25" class="label" text-anchor="middle">Porte H (Hadamard)</text>
+  <text x="270" y="75" class="state">|0⟩</text>
+  <line x1="295" y1="70" x2="325" y2="70" class="wire"/>
+  <rect x="325" y="45" width="50" height="50" class="gate-h"/>
+  <text x="350" y="78" class="gate-text" text-anchor="middle" fill="#A855F7">H</text>
+  <line x1="375" y1="70" x2="405" y2="70" class="wire"/>
+  <text x="410" y="75" class="state" font-size="13">|0⟩+|1⟩</text>
+  <text x="270" y="145" class="state">|1⟩</text>
+  <line x1="295" y1="140" x2="325" y2="140" class="wire"/>
+  <rect x="325" y="115" width="50" height="50" class="gate-h"/>
+  <text x="350" y="148" class="gate-text" text-anchor="middle" fill="#A855F7">H</text>
+  <line x1="375" y1="140" x2="405" y2="140" class="wire"/>
+  <text x="410" y="145" class="state" font-size="13">|0⟩-|1⟩</text>
+  <!-- Z Gate -->
+  <text x="590" y="25" class="label" text-anchor="middle">Porte Z (Phase)</text>
+  <text x="510" y="75" class="state">|0⟩</text>
+  <line x1="535" y1="70" x2="565" y2="70" class="wire"/>
+  <rect x="565" y="45" width="50" height="50" class="gate-z"/>
+  <text x="590" y="78" class="gate-text" text-anchor="middle" fill="#F472B6">Z</text>
+  <line x1="615" y1="70" x2="645" y2="70" class="wire"/>
+  <text x="655" y="75" class="state">|0⟩</text>
+  <text x="510" y="145" class="state">|1⟩</text>
+  <line x1="535" y1="140" x2="565" y2="140" class="wire"/>
+  <rect x="565" y="115" width="50" height="50" class="gate-z"/>
+  <text x="590" y="148" class="gate-text" text-anchor="middle" fill="#F472B6">Z</text>
+  <line x1="615" y1="140" x2="645" y2="140" class="wire"/>
+  <text x="652" y="145" class="state">-|1⟩</text>
+  <!-- Caption -->
+  <text x="350" y="205" class="label" text-anchor="middle" font-size="12">Les trois portes quantiques fondamentales</text>
+</svg>

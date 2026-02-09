@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" fill="none">
+  <style>
+    text { font-family: 'Nunito', sans-serif; fill: #F0F4FF; }
+    .bar { rx: 4; }
+    .label { font-size: 12px; fill: #94A3B8; }
+    .title { font-size: 14px; fill: #F0F4FF; font-weight: bold; }
+    .accent { font-size: 12px; fill: #00D4FF; font-weight: bold; }
+  </style>
+  <!-- Title -->
+  <text x="150" y="22" class="title" text-anchor="middle">Avant Grover</text>
+  <text x="450" y="22" class="title" text-anchor="middle">Apres Grover (√N iterations)</text>
+  <!-- Before Grover - equal probabilities -->
+  <rect x="30" y="35" width="30" height="80" class="bar" fill="#263354"/>
+  <rect x="70" y="35" width="30" height="80" class="bar" fill="#263354"/>
+  <rect x="110" y="35" width="30" height="80" class="bar" fill="#34D399" opacity="0.5"/>
+  <rect x="150" y="35" width="30" height="80" class="bar" fill="#263354"/>
+  <rect x="190" y="35" width="30" height="80" class="bar" fill="#263354"/>
+  <rect x="230" y="35" width="30" height="80" class="bar" fill="#263354"/>
+  <text x="30" y="130" class="label">000</text>
+  <text x="70" y="130" class="label">001</text>
+  <text x="110" y="130" class="accent">010</text>
+  <text x="150" y="130" class="label">011</text>
+  <text x="190" y="130" class="label">100</text>
+  <text x="230" y="130" class="label">101</text>
+  <text x="150" y="150" class="label" text-anchor="middle">Toutes les probabilites egales (1/N)</text>
+  <!-- Arrow -->
+  <line x1="280" y1="75" x2="320" y2="75" stroke="#FBBF24" stroke-width="2" marker-end="url(#arr)"/>
+  <defs><marker id="arr" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#FBBF24"/></marker></defs>
+  <text x="300" y="65" class="label" text-anchor="middle" font-size="20">→</text>
+  <!-- After Grover - amplified -->
+  <rect x="340" y="95" width="30" height="20" class="bar" fill="#263354" opacity="0.3"/>
+  <rect x="380" y="95" width="30" height="20" class="bar" fill="#263354" opacity="0.3"/>
+  <rect x="420" y="35" width="30" height="80" class="bar" fill="#00D4FF"/>
+  <rect x="460" y="95" width="30" height="20" class="bar" fill="#263354" opacity="0.3"/>
+  <rect x="500" y="95" width="30" height="20" class="bar" fill="#263354" opacity="0.3"/>
+  <rect x="540" y="95" width="30" height="20" class="bar" fill="#263354" opacity="0.3"/>
+  <text x="340" y="130" class="label">000</text>
+  <text x="380" y="130" class="label">001</text>
+  <text x="420" y="130" class="accent">010</text>
+  <text x="460" y="130" class="label">011</text>
+  <text x="500" y="130" class="label">100</text>
+  <text x="540" y="130" class="label">101</text>
+  <text x="450" y="150" class="label" text-anchor="middle">La bonne reponse a une probabilite ~100% !</text>
+  <!-- Comparison -->
+  <rect x="50" y="175" width="500" height="75" rx="12" fill="#1E2640" stroke="#00D4FF" stroke-width="1" opacity="0.5"/>
+  <text x="300" y="200" class="title" text-anchor="middle" font-size="13">Recherche dans 1 000 000 elements :</text>
+  <text x="170" y="225" text-anchor="middle" fill="#EF4444" font-size="13" font-family="Nunito">Classique : ~1 000 000 etapes</text>
+  <text x="430" y="225" text-anchor="middle" fill="#34D399" font-size="13" font-family="Nunito" font-weight="bold">Grover : ~1 000 etapes !</text>
+</svg>

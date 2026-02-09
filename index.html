@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuantumFun - Explore l'informatique quantique !</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">&#9883;</span>
+                <span class="logo-text">Quantum<span class="logo-highlight">Fun</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="lessons.html" class="nav-link">Lecons</a>
+                <a href="badges.html" class="nav-link">Badges</a>
+                <a href="progress.html" class="nav-link">Ma Progression</a>
+            </div>
+            <div class="nav-progress">
+                <div class="mini-progress-bar">
+                    <div class="mini-progress-fill" id="globalProgress"></div>
+                </div>
+                <span class="progress-text" id="globalProgressText">0%</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Explore le monde<br>
+                <span class="gradient-text">Quantique</span> !
+            </h1>
+            <p class="hero-subtitle">
+                20 lecons interactives pour comprendre l'informatique quantique.
+                Des concepts fascinants, des quiz et beaucoup de fun !
+            </p>
+            <div class="hero-buttons">
+                <a href="lessons.html" class="btn btn-primary btn-lg">
+                    <span class="btn-icon">&#9883;</span> Commencer l'aventure
+                </a>
+                <a href="#features" class="btn btn-outline btn-lg">
+                    <span class="btn-icon">&#128064;</span> Decouvrir
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">20</span>
+                    <span class="stat-label">Lecons</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">20</span>
+                    <span class="stat-label">Quiz</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">15</span>
+                    <span class="stat-label">Badges</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="quantum-display">
+                <div class="quantum-display-header">
+                    <span class="dot dot-red"></span>
+                    <span class="dot dot-yellow"></span>
+                    <span class="dot dot-green"></span>
+                    <span class="quantum-display-title">qubit_explorer.py</span>
+                </div>
+                <pre class="quantum-display-body"><code><span class="cmt"># Mon premier qubit !</span>
+<span class="kw">from</span> quantum <span class="kw">import</span> Qubit
+
+qubit = Qubit()
+qubit.<span class="fn">hadamard</span>()  <span class="cmt"># Superposition !</span>
+
+<span class="kw">print</span>(<span class="str">"Etat :"</span>, qubit.<span class="fn">state</span>())
+<span class="cmt"># |&psi;&rang; = </span><span class="state">1/&radic;2 |0&rang; + 1/&radic;2 |1&rang;</span>
+
+resultat = qubit.<span class="fn">mesurer</span>()
+<span class="kw">print</span>(<span class="str">"Mesure :"</span>, resultat)
+<span class="cmt"># &rarr; 0 ou 1 (aleatoire !)</span></code></pre>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <h2 class="section-title">Pourquoi <span class="gradient-text">QuantumFun</span> ?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">&#9883;</div>
+                <h3>Le quantique pour tous</h3>
+                <p>20 lecons progressives qui rendent l'informatique quantique accessible. Zero prerequis en physique avancee !</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#129504;</div>
+                <h3>Comprendre par l'analogie</h3>
+                <p>Chaque concept abstrait est explique avec des analogies du quotidien. La superposition ? C'est comme une piece en l'air !</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#127942;</div>
+                <h3>Gagne des badges</h3>
+                <p>Debloque des badges en progressant. Deviens un vrai explorateur quantique !</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#128300;</div>
+                <h3>Quiz interactifs</h3>
+                <p>Teste ta comprehension avec des quiz a chaque lecon. Verifie que tu maitrises les concepts !</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#128202;</div>
+                <h3>Suis ta progression</h3>
+                <p>Un tableau de bord pour voir ton avancement et savoir exactement ou tu en es.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#128640;</div>
+                <h3>Du qubit au futur</h3>
+                <p>Des bases jusqu'aux algorithmes quantiques et aux vrais ordinateurs : un parcours complet !</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section class="roadmap">
+        <h2 class="section-title">Ton parcours <span class="gradient-text">quantique</span></h2>
+        <div class="roadmap-track">
+            <div class="roadmap-item">
+                <div class="roadmap-badge level-beginner">&#127793;</div>
+                <h3>Debutant</h3>
+                <p>Lecons 1-5</p>
+                <span class="roadmap-desc">Qubits, superposition, intrication</span>
+            </div>
+            <div class="roadmap-connector"></div>
+            <div class="roadmap-item">
+                <div class="roadmap-badge level-intermediate">&#127775;</div>
+                <h3>Intermediaire</h3>
+                <p>Lecons 6-10</p>
+                <span class="roadmap-desc">Portes quantiques, circuits</span>
+            </div>
+            <div class="roadmap-connector"></div>
+            <div class="roadmap-item">
+                <div class="roadmap-badge level-advanced">&#128640;</div>
+                <h3>Avance</h3>
+                <p>Lecons 11-15</p>
+                <span class="roadmap-desc">Algorithmes quantiques</span>
+            </div>
+            <div class="roadmap-connector"></div>
+            <div class="roadmap-item">
+                <div class="roadmap-badge level-expert">&#129351;</div>
+                <h3>Expert</h3>
+                <p>Lecons 16-20</p>
+                <span class="roadmap-desc">Applications, cryptographie, futur</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-content">
+            <h2>Pret(e) a explorer le quantique ? &#9883;</h2>
+            <p>Plonge dans un monde ou un bit peut etre 0 ET 1 en meme temps !</p>
+            <a href="lessons.html" class="btn btn-primary btn-lg">
+                <span class="btn-icon">&#128640;</span> C'est parti !
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="logo-icon">&#9883;</span>
+                <span class="logo-text">Quantum<span class="logo-highlight">Fun</span></span>
+            </div>
+            <p class="footer-text">Fait avec &#10084;&#65039; pour les ados curieux du monde quantique.</p>
+            <div class="footer-links">
+                <a href="lessons.html">Lecons</a>
+                <a href="badges.html">Badges</a>
+                <a href="progress.html">Progression</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/confetti.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

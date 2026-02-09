@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 310" fill="none">
+  <style>
+    text { font-family: 'Nunito', sans-serif; fill: #F0F4FF; }
+    .label { font-size: 12px; fill: #94A3B8; }
+    .title { font-size: 14px; fill: #F0F4FF; font-weight: bold; }
+    .name { font-size: 16px; font-weight: bold; }
+  </style>
+  <!-- Title -->
+  <text x="300" y="22" class="title" text-anchor="middle">Protocole BB84 : Distribution Quantique de Cle</text>
+  <!-- Alice -->
+  <rect x="20" y="40" width="120" height="70" rx="12" fill="#1E2640" stroke="#F472B6" stroke-width="2"/>
+  <text x="80" y="65" class="name" text-anchor="middle" fill="#F472B6">Alice</text>
+  <text x="80" y="82" text-anchor="middle" font-size="28">👩‍💻</text>
+  <!-- Quantum channel -->
+  <line x1="145" y1="75" x2="435" y2="75" stroke="#00D4FF" stroke-width="2"/>
+  <text x="290" y="65" class="label" text-anchor="middle" fill="#00D4FF">Canal quantique (photons)</text>
+  <!-- Qubits flying -->
+  <circle cx="220" cy="75" r="8" fill="#00D4FF" opacity="0.6">
+    <animate attributeName="cx" values="160;420" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.8;0.2" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="280" cy="75" r="6" fill="#A855F7" opacity="0.4">
+    <animate attributeName="cx" values="180;400" dur="3.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;0.1" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Bob -->
+  <rect x="440" y="40" width="120" height="70" rx="12" fill="#1E2640" stroke="#00D4FF" stroke-width="2"/>
+  <text x="500" y="65" class="name" text-anchor="middle" fill="#00D4FF">Bob</text>
+  <text x="500" y="82" text-anchor="middle" font-size="28">👨‍💻</text>
+  <!-- Eve (spy) -->
+  <rect x="230" y="120" width="120" height="60" rx="12" fill="#1E2640" stroke="#EF4444" stroke-width="2" stroke-dasharray="6 3"/>
+  <text x="290" y="142" class="name" text-anchor="middle" fill="#EF4444">Eve 🕵️</text>
+  <text x="290" y="165" class="label" text-anchor="middle" fill="#EF4444">Espion(ne)</text>
+  <!-- X mark on Eve -->
+  <line x1="260" y1="170" x2="320" y2="170" stroke="#EF4444" stroke-width="0"/>
+  <!-- Arrow from Eve trying to intercept -->
+  <line x1="290" y1="120" x2="290" y2="90" stroke="#EF4444" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="340" y="100" fill="#EF4444" font-size="11">Mesurer = perturber !</text>
+  <!-- Key comparison -->
+  <rect x="50" y="200" width="500" height="105" rx="12" fill="#1E2640" stroke="#34D399" stroke-width="1"/>
+  <text x="300" y="225" class="title" text-anchor="middle">Resultat :</text>
+  <text x="300" y="248" class="label" text-anchor="middle" font-size="13" fill="#34D399">Sans espion : Alice et Bob ont la meme cle secrete ✓</text>
+  <text x="300" y="270" class="label" text-anchor="middle" font-size="13" fill="#EF4444">Avec espion : trop d'erreurs detectees → cle rejetee ✗</text>
+  <text x="300" y="295" class="label" text-anchor="middle" font-size="11">Securite garantie par les lois de la physique quantique !</text>
+</svg>

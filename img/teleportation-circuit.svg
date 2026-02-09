@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 280" fill="none">
+  <style>
+    text { font-family: 'JetBrains Mono', monospace; fill: #F0F4FF; }
+    .wire { stroke: #64748B; stroke-width: 2; }
+    .cwire { stroke: #FBBF24; stroke-width: 1.5; stroke-dasharray: 6 4; }
+    .gate { fill: #1E2640; stroke: #A855F7; stroke-width: 2; rx: 8; }
+    .gate2 { fill: #1E2640; stroke: #00D4FF; stroke-width: 2; rx: 8; }
+    .cnot-ctrl { fill: #00D4FF; }
+    .cnot-target { stroke: #00D4FF; stroke-width: 2; fill: none; }
+    .cnot-line { stroke: #00D4FF; stroke-width: 2; }
+    .label { font-size: 13px; fill: #94A3B8; }
+    .name { font-size: 14px; fill: #F472B6; font-weight: bold; }
+    .state { font-size: 15px; fill: #00D4FF; }
+    .gate-text { font-size: 20px; font-weight: bold; }
+    .measure { fill: #1E2640; stroke: #FBBF24; stroke-width: 2; rx: 8; }
+  </style>
+  <!-- Labels -->
+  <text x="15" y="60" class="name">Alice</text>
+  <text x="15" y="95" class="state" font-size="12">|ψ⟩</text>
+  <text x="15" y="155" class="state" font-size="12">|0⟩</text>
+  <text x="15" y="225" class="name">Bob</text>
+  <text x="15" y="240" class="state" font-size="12">|0⟩</text>
+  <!-- Wires -->
+  <line x1="50" y1="90" x2="600" y2="90" class="wire"/>
+  <line x1="50" y1="150" x2="600" y2="150" class="wire"/>
+  <line x1="50" y1="235" x2="600" y2="235" class="wire"/>
+  <!-- EPR pair: H on q1 -->
+  <rect x="80" y="125" width="45" height="50" class="gate"/>
+  <text x="102" y="158" class="gate-text" text-anchor="middle" fill="#A855F7">H</text>
+  <!-- CNOT q1->q2 -->
+  <circle cx="175" cy="150" r="6" class="cnot-ctrl"/>
+  <line x1="175" y1="156" x2="175" y2="220" class="cnot-line"/>
+  <circle cx="175" cy="235" r="13" class="cnot-target"/>
+  <line x1="162" y1="235" x2="188" y2="235" class="cnot-line"/>
+  <line x1="175" y1="222" x2="175" y2="248" class="cnot-line"/>
+  <!-- Bracket: entangled pair -->
+  <text x="210" y="195" class="label" font-size="11">paire intriguee</text>
+  <!-- Alice: CNOT psi->q1 -->
+  <circle cx="290" cy="90" r="6" class="cnot-ctrl"/>
+  <line x1="290" y1="96" x2="290" y2="135" class="cnot-line"/>
+  <circle cx="290" cy="150" r="13" class="cnot-target"/>
+  <line x1="277" y1="150" x2="303" y2="150" class="cnot-line"/>
+  <line x1="290" y1="137" x2="290" y2="163" class="cnot-line"/>
+  <!-- Alice: H on psi -->
+  <rect x="335" y="65" width="45" height="50" class="gate"/>
+  <text x="357" y="98" class="gate-text" text-anchor="middle" fill="#A855F7">H</text>
+  <!-- Measurements -->
+  <rect x="420" y="65" width="45" height="50" class="measure"/>
+  <text x="442" y="98" text-anchor="middle" fill="#FBBF24" font-size="18">M</text>
+  <rect x="420" y="125" width="45" height="50" class="measure"/>
+  <text x="442" y="158" text-anchor="middle" fill="#FBBF24" font-size="18">M</text>
+  <!-- Classical bits -->
+  <line x1="465" y1="90" x2="520" y2="90" class="cwire"/>
+  <line x1="520" y1="90" x2="520" y2="235" class="cwire"/>
+  <line x1="465" y1="150" x2="490" y2="150" class="cwire"/>
+  <line x1="490" y1="150" x2="490" y2="210" class="cwire"/>
+  <line x1="490" y1="210" x2="540" y2="235" class="cwire"/>
+  <!-- Bob corrections -->
+  <rect x="535" y="210" width="45" height="50" class="gate2"/>
+  <text x="558" y="243" class="gate-text" text-anchor="middle" fill="#00D4FF" font-size="14">X/Z</text>
+  <!-- Result -->
+  <text x="600" y="240" class="state" font-size="14">|ψ⟩</text>
+  <!-- Caption -->
+  <text x="340" y="275" class="label" text-anchor="middle" font-size="12">Teleportation quantique : l'etat |ψ⟩ est transfere d'Alice a Bob</text>
+</svg>

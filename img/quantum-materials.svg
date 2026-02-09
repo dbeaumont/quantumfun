@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" fill="none">
+  <style>
+    text { font-family: 'Nunito', sans-serif; fill: #F0F4FF; }
+    .label { font-size: 12px; fill: #94A3B8; }
+    .title { font-size: 14px; fill: #F0F4FF; font-weight: bold; }
+  </style>
+  <text x="280" y="22" class="title" text-anchor="middle">Materiaux du futur : optimises par le quantique</text>
+
+  <!-- Battery -->
+  <rect x="20" y="48" width="120" height="90" rx="12" fill="#1E2640" stroke="#34D399" stroke-width="2"/>
+  <text x="80" y="78" text-anchor="middle" fill="#34D399" font-size="22">🔋</text>
+  <text x="80" y="98" text-anchor="middle" fill="#34D399" font-size="11" font-weight="bold">Batteries</text>
+  <text x="80" y="113" class="label" text-anchor="middle" font-size="10">10x plus</text>
+  <text x="80" y="126" class="label" text-anchor="middle" font-size="10">d'autonomie</text>
+
+  <!-- Superconductor -->
+  <rect x="155" y="48" width="125" height="90" rx="12" fill="#1E2640" stroke="#00D4FF" stroke-width="2"/>
+  <text x="218" y="78" text-anchor="middle" fill="#00D4FF" font-size="22">⚡</text>
+  <text x="218" y="98" text-anchor="middle" fill="#00D4FF" font-size="10" font-weight="bold">Supraconducteurs</text>
+  <text x="218" y="113" class="label" text-anchor="middle" font-size="10">Zero perte</text>
+  <text x="218" y="126" class="label" text-anchor="middle" font-size="10">d'electricite</text>
+
+  <!-- Catalysts -->
+  <rect x="295" y="48" width="120" height="90" rx="12" fill="#1E2640" stroke="#FBBF24" stroke-width="2"/>
+  <text x="355" y="78" text-anchor="middle" fill="#FBBF24" font-size="22">🧪</text>
+  <text x="355" y="98" text-anchor="middle" fill="#FBBF24" font-size="11" font-weight="bold">Catalyseurs</text>
+  <text x="355" y="113" class="label" text-anchor="middle" font-size="10">Chimie propre</text>
+  <text x="355" y="126" class="label" text-anchor="middle" font-size="10">et efficace</text>
+
+  <!-- Ultra-materials -->
+  <rect x="430" y="48" width="110" height="90" rx="12" fill="#1E2640" stroke="#F472B6" stroke-width="2"/>
+  <text x="485" y="78" text-anchor="middle" fill="#F472B6" font-size="22">🏗️</text>
+  <text x="485" y="98" text-anchor="middle" fill="#F472B6" font-size="11" font-weight="bold">Ultra-resistant</text>
+  <text x="485" y="113" class="label" text-anchor="middle" font-size="10">Plus leger</text>
+  <text x="485" y="126" class="label" text-anchor="middle" font-size="10">et plus solide</text>
+
+  <!-- Bottom explanation -->
+  <rect x="40" y="155" width="480" height="55" rx="10" fill="#1E2640" stroke="#A855F7" stroke-width="1.5"/>
+  <text x="280" y="175" text-anchor="middle" fill="#A855F7" font-size="12" font-weight="bold">Pourquoi le quantique ?</text>
+  <text x="280" y="193" class="label" text-anchor="middle" font-size="10">Les proprietes des materiaux sont gouvernees</text>
+  <text x="280" y="205" class="label" text-anchor="middle" font-size="10">par la mecanique quantique → un ordinateur quantique les simule naturellement</text>
+</svg>

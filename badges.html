@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Badges - QuantumFun</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">&#9883;</span>
+                <span class="logo-text">Quantum<span class="logo-highlight">Fun</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="lessons.html" class="nav-link">Lecons</a>
+                <a href="badges.html" class="nav-link active">Badges</a>
+                <a href="progress.html" class="nav-link">Ma Progression</a>
+            </div>
+            <div class="nav-progress">
+                <div class="mini-progress-bar">
+                    <div class="mini-progress-fill" id="globalProgress"></div>
+                </div>
+                <span class="progress-text" id="globalProgressText">0%</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <div class="page-container">
+        <!-- Page Header -->
+        <div class="badges-header">
+            <h1 class="page-title">Tes <span class="gradient-text">Badges</span></h1>
+            <p class="page-subtitle">Collectionne les badges en progressant dans les lecons. Chaque badge recompense un accomplissement !</p>
+            <div class="badges-counter">
+                <span class="badges-count" id="badgesCount">0</span>
+                <span class="badges-total">/ 15 badges debloques</span>
+            </div>
+        </div>
+
+        <!-- Badges Grid -->
+        <div class="badges-grid" id="badgesGrid">
+            <!-- Dynamically populated by JS -->
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="logo-icon">&#9883;</span>
+                <span class="logo-text">Quantum<span class="logo-highlight">Fun</span></span>
+            </div>
+            <p class="footer-text">Fait avec &#10084;&#65039; pour les ados curieux du monde quantique.</p>
+            <div class="footer-links">
+                <a href="lessons.html">Lecons</a>
+                <a href="badges.html">Badges</a>
+                <a href="progress.html">Progression</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/confetti.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/badges-page.js"></script>
+</body>
+</html>

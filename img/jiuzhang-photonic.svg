@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" fill="none">
+  <style>
+    text { font-family: 'Nunito', sans-serif; fill: #F0F4FF; }
+    .label { font-size: 12px; fill: #94A3B8; }
+    .title { font-size: 14px; fill: #F0F4FF; font-weight: bold; }
+  </style>
+  <text x="280" y="22" class="title" text-anchor="middle">Jiuzhang : l'ordinateur quantique photonique chinois</text>
+
+  <!-- Laser source -->
+  <rect x="20" y="50" width="100" height="70" rx="12" fill="#1E2640" stroke="#EF4444" stroke-width="2"/>
+  <text x="70" y="72" text-anchor="middle" fill="#EF4444" font-size="22">💡</text>
+  <text x="70" y="92" text-anchor="middle" fill="#EF4444" font-size="11" font-weight="bold">Laser</text>
+  <text x="70" y="106" class="label" text-anchor="middle" font-size="10">775 nm</text>
+
+  <!-- Photon beams from laser -->
+  <line x1="120" y1="75" x2="165" y2="60" stroke="#FBBF24" stroke-width="2" stroke-dasharray="4,3" opacity="0.8"/>
+  <line x1="120" y1="85" x2="165" y2="85" stroke="#FBBF24" stroke-width="2" stroke-dasharray="4,3" opacity="0.8"/>
+  <line x1="120" y1="95" x2="165" y2="110" stroke="#FBBF24" stroke-width="2" stroke-dasharray="4,3" opacity="0.8"/>
+
+  <!-- Photon sources (TMSS) -->
+  <rect x="165" y="42" width="110" height="85" rx="12" fill="#1E2640" stroke="#FBBF24" stroke-width="2"/>
+  <text x="220" y="62" text-anchor="middle" fill="#FBBF24" font-size="12" font-weight="bold">25 sources</text>
+  <text x="220" y="78" text-anchor="middle" fill="#FBBF24" font-size="11">de photons</text>
+  <text x="220" y="94" class="label" text-anchor="middle" font-size="10">Etats comprimes</text>
+  <text x="220" y="108" class="label" text-anchor="middle" font-size="10">a deux modes</text>
+  <!-- Photon dots -->
+  <circle cx="190" cy="118" r="3" fill="#FBBF24" opacity="0.6"/>
+  <circle cx="205" cy="121" r="3" fill="#FBBF24" opacity="0.8"/>
+  <circle cx="220" cy="118" r="3" fill="#FBBF24" opacity="0.6"/>
+  <circle cx="235" cy="121" r="3" fill="#FBBF24" opacity="0.8"/>
+  <circle cx="250" cy="118" r="3" fill="#FBBF24" opacity="0.6"/>
+
+  <!-- Beam paths -->
+  <line x1="275" y1="65" x2="310" y2="55" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6"/>
+  <line x1="275" y1="75" x2="310" y2="70" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6"/>
+  <line x1="275" y1="85" x2="310" y2="85" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6"/>
+  <line x1="275" y1="95" x2="310" y2="100" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6"/>
+  <line x1="275" y1="105" x2="310" y2="115" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6"/>
+
+  <!-- Interferometer network -->
+  <rect x="310" y="40" width="120" height="90" rx="12" fill="#1E2640" stroke="#00D4FF" stroke-width="2"/>
+  <text x="370" y="62" text-anchor="middle" fill="#00D4FF" font-size="12" font-weight="bold">Reseau optique</text>
+  <text x="370" y="78" class="label" text-anchor="middle" fill="#00D4FF" font-size="10">Miroirs + separateurs</text>
+  <text x="370" y="92" class="label" text-anchor="middle" fill="#00D4FF" font-size="10">de faisceaux</text>
+  <!-- Mirror symbols -->
+  <line x1="330" y1="100" x2="340" y2="110" stroke="#00D4FF" stroke-width="2" opacity="0.5"/>
+  <line x1="355" y1="100" x2="365" y2="110" stroke="#00D4FF" stroke-width="2" opacity="0.5"/>
+  <line x1="380" y1="100" x2="390" y2="110" stroke="#00D4FF" stroke-width="2" opacity="0.5"/>
+  <line x1="400" y1="100" x2="410" y2="110" stroke="#00D4FF" stroke-width="2" opacity="0.5"/>
+
+  <!-- Beam paths to detectors -->
+  <line x1="430" y1="65" x2="465" y2="55" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6"/>
+  <line x1="430" y1="75" x2="465" y2="70" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6"/>
+  <line x1="430" y1="85" x2="465" y2="85" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6"/>
+  <line x1="430" y1="95" x2="465" y2="100" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6"/>
+  <line x1="430" y1="105" x2="465" y2="115" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6"/>
+
+  <!-- Detectors -->
+  <rect x="465" y="42" width="80" height="85" rx="12" fill="#1E2640" stroke="#34D399" stroke-width="2"/>
+  <text x="505" y="62" text-anchor="middle" fill="#34D399" font-size="12" font-weight="bold">Detecteurs</text>
+  <text x="505" y="78" class="label" text-anchor="middle" fill="#34D399" font-size="10">100 detecteurs</text>
+  <text x="505" y="92" class="label" text-anchor="middle" fill="#34D399" font-size="10">de photons</text>
+  <!-- Detector dots -->
+  <circle cx="485" cy="108" r="4" fill="#34D399" opacity="0.4" stroke="#34D399" stroke-width="1"/>
+  <circle cx="505" cy="108" r="4" fill="#34D399" opacity="0.4" stroke="#34D399" stroke-width="1"/>
+  <circle cx="525" cy="108" r="4" fill="#34D399" opacity="0.4" stroke="#34D399" stroke-width="1"/>
+
+  <!-- Comparison boxes -->
+  <rect x="30" y="148" width="240" height="65" rx="12" fill="#1E2640" stroke="#00D4FF" stroke-width="1.5"/>
+  <text x="150" y="168" text-anchor="middle" fill="#00D4FF" font-size="13" font-weight="bold">Jiuzhang (photonique)</text>
+  <text x="150" y="186" class="label" text-anchor="middle">76 photons detectes</text>
+  <text x="150" y="202" class="label" text-anchor="middle" fill="#34D399" font-weight="bold">200 secondes</text>
+
+  <text x="280" y="183" text-anchor="middle" fill="#64748B" font-size="14">vs</text>
+
+  <rect x="290" y="148" width="240" height="65" rx="12" fill="#1E2640" stroke="#EF4444" stroke-width="1.5"/>
+  <text x="410" y="168" text-anchor="middle" fill="#EF4444" font-size="13" font-weight="bold">Superordinateur classique</text>
+  <text x="410" y="186" class="label" text-anchor="middle">Sunway TaihuLight</text>
+  <text x="410" y="202" class="label" text-anchor="middle" fill="#EF4444" font-weight="bold">2,5 milliards d'annees</text>
+
+  <!-- Key difference -->
+  <rect x="130" y="225" width="300" height="28" rx="8" fill="#1E2640" stroke="#A855F7" stroke-width="1.5"/>
+  <text x="280" y="244" text-anchor="middle" fill="#A855F7" font-size="12" font-weight="bold">Photons = calcul a la vitesse de la lumiere !</text>
+
+  <text x="280" y="258" class="label" text-anchor="middle" font-size="10">Pan Jianwei &amp; Lu Chaoyang — USTC, Chine — Decembre 2020</text>
+</svg>

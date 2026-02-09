@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" fill="none">
+  <style>
+    text { font-family: 'Nunito', sans-serif; fill: #F0F4FF; }
+    .label { font-size: 12px; fill: #94A3B8; }
+    .title { font-size: 14px; fill: #F0F4FF; font-weight: bold; }
+  </style>
+  <text x="280" y="22" class="title" text-anchor="middle">L'algorithme de Shor vs la cryptographie RSA</text>
+  <!-- RSA lock -->
+  <rect x="30" y="40" width="230" height="90" rx="14" fill="#1E2640" stroke="#64748B" stroke-width="2"/>
+  <text x="145" y="62" text-anchor="middle" font-size="24">🔒</text>
+  <text x="145" y="82" class="title" text-anchor="middle" font-size="13">Cle RSA = N = p x q</text>
+  <text x="145" y="102" class="label" text-anchor="middle">Deux grands nombres premiers</text>
+  <text x="145" y="118" class="label" text-anchor="middle" fill="#00D4FF" font-size="11">ex: 7919 x 7907 = 62,615,533</text>
+  <!-- Arrow -->
+  <text x="280" y="90" text-anchor="middle" fill="#FBBF24" font-size="24">→</text>
+  <!-- Classical attempt -->
+  <rect x="300" y="40" width="230" height="90" rx="14" fill="#1E2640" stroke="#EF4444" stroke-width="2"/>
+  <text x="415" y="62" text-anchor="middle" font-size="24">🖥️</text>
+  <text x="415" y="82" class="title" text-anchor="middle" font-size="12" fill="#EF4444">Classique : factoriser N</text>
+  <text x="415" y="100" class="label" text-anchor="middle">Tester chaque diviseur...</text>
+  <text x="415" y="118" class="label" text-anchor="middle" fill="#EF4444">Millions d'annees pour RSA-2048</text>
+  <!-- Quantum approach -->
+  <rect x="115" y="155" width="330" height="90" rx="14" fill="#1E2640" stroke="#00D4FF" stroke-width="2"/>
+  <text x="280" y="178" text-anchor="middle" font-size="24">⚛️</text>
+  <text x="280" y="198" class="title" text-anchor="middle" font-size="13" fill="#00D4FF">Shor (quantique) : trouver la periode → facteurs</text>
+  <text x="280" y="218" class="label" text-anchor="middle">Transformee de Fourier quantique + superposition</text>
+  <text x="280" y="236" class="label" text-anchor="middle" fill="#34D399" font-weight="bold">Quelques heures seulement !</text>
+  <!-- Timeline -->
+  <text x="280" y="258" class="label" text-anchor="middle" font-size="11">Peter Shor, 1994 — MIT</text>
+</svg>

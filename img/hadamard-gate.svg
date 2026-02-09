@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" fill="none">
+  <style>
+    text { font-family: 'JetBrains Mono', monospace; fill: #F0F4FF; }
+    .wire { stroke: #64748B; stroke-width: 2; }
+    .gate { fill: #1E2640; stroke: #A855F7; stroke-width: 2; rx: 8; }
+    .label { font-size: 13px; fill: #94A3B8; }
+    .state { font-size: 16px; fill: #00D4FF; }
+    .gate-text { font-size: 24px; font-weight: bold; fill: #A855F7; }
+    .arrow { font-size: 18px; fill: #FBBF24; }
+    .eq { font-size: 14px; fill: #34D399; }
+  </style>
+  <!-- H|0> = superposition -->
+  <text x="260" y="22" class="label" text-anchor="middle" font-size="14" fill="#F0F4FF" font-weight="bold">La porte de Hadamard : creatrice de superposition</text>
+  <text x="30" y="75" class="state">|0⟩</text>
+  <line x1="55" y1="70" x2="95" y2="70" class="wire"/>
+  <rect x="95" y="45" width="55" height="50" class="gate"/>
+  <text x="122" y="78" class="gate-text" text-anchor="middle">H</text>
+  <line x1="150" y1="70" x2="190" y2="70" class="wire"/>
+  <text x="200" y="75" class="state" font-size="14">(|0⟩+|1⟩)/√2</text>
+  <text x="400" y="75" class="eq">50% |0⟩, 50% |1⟩</text>
+  <!-- H|1> = superposition with minus -->
+  <text x="30" y="145" class="state">|1⟩</text>
+  <line x1="55" y1="140" x2="95" y2="140" class="wire"/>
+  <rect x="95" y="115" width="55" height="50" class="gate"/>
+  <text x="122" y="148" class="gate-text" text-anchor="middle">H</text>
+  <line x1="150" y1="140" x2="190" y2="140" class="wire"/>
+  <text x="200" y="145" class="state" font-size="14">(|0⟩-|1⟩)/√2</text>
+  <text x="400" y="145" class="eq">50% |0⟩, 50% |1⟩</text>
+  <!-- HH = identity -->
+  <text x="260" y="195" class="label" text-anchor="middle" font-size="14" fill="#FBBF24" font-weight="bold">Appliquer H deux fois = retour au depart !</text>
+  <text x="30" y="245" class="state">|0⟩</text>
+  <line x1="55" y1="240" x2="95" y2="240" class="wire"/>
+  <rect x="95" y="215" width="55" height="50" class="gate"/>
+  <text x="122" y="248" class="gate-text" text-anchor="middle">H</text>
+  <line x1="150" y1="240" x2="195" y2="240" class="wire"/>
+  <rect x="195" y="215" width="55" height="50" class="gate"/>
+  <text x="222" y="248" class="gate-text" text-anchor="middle">H</text>
+  <line x1="250" y1="240" x2="290" y2="240" class="wire"/>
+  <text x="300" y="245" class="state">|0⟩</text>
+  <text x="360" y="245" class="eq">← identique !</text>
+</svg>

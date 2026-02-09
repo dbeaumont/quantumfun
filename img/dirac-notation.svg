@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" fill="none">
+  <style>
+    text { font-family: 'JetBrains Mono', monospace; fill: #F0F4FF; }
+    .label { font-size: 12px; fill: #94A3B8; font-family: 'Nunito', sans-serif; }
+    .title { font-size: 14px; fill: #F0F4FF; font-weight: bold; font-family: 'Nunito', sans-serif; }
+    .ket { font-size: 22px; fill: #00D4FF; font-weight: bold; }
+    .bra { font-size: 22px; fill: #A855F7; font-weight: bold; }
+    .desc { font-size: 13px; fill: #94A3B8; font-family: 'Nunito', sans-serif; }
+  </style>
+  <text x="260" y="22" class="title" text-anchor="middle">La notation de Dirac (bra-ket)</text>
+  <!-- Ket -->
+  <rect x="30" y="40" width="210" height="70" rx="12" fill="#1E2640" stroke="#00D4FF" stroke-width="2"/>
+  <text x="135" y="68" class="ket" text-anchor="middle">|ψ⟩</text>
+  <text x="135" y="92" class="desc" text-anchor="middle" fill="#00D4FF">"ket psi" = etat quantique</text>
+  <!-- Bra -->
+  <rect x="280" y="40" width="210" height="70" rx="12" fill="#1E2640" stroke="#A855F7" stroke-width="2"/>
+  <text x="385" y="68" class="bra" text-anchor="middle">⟨ψ|</text>
+  <text x="385" y="92" class="desc" text-anchor="middle" fill="#A855F7">"bra psi" = conjugue</text>
+  <!-- Basis states -->
+  <text x="260" y="140" class="title" text-anchor="middle">Les etats de base :</text>
+  <!-- |0> -->
+  <rect x="30" y="155" width="100" height="50" rx="10" fill="#1E2640" stroke="#00D4FF" stroke-width="1.5"/>
+  <text x="80" y="185" class="ket" text-anchor="middle">|0⟩</text>
+  <text x="80" y="225" class="desc" text-anchor="middle">= "eteint"</text>
+  <!-- |1> -->
+  <rect x="155" y="155" width="100" height="50" rx="10" fill="#1E2640" stroke="#00D4FF" stroke-width="1.5"/>
+  <text x="205" y="185" class="ket" text-anchor="middle">|1⟩</text>
+  <text x="205" y="225" class="desc" text-anchor="middle">= "allume"</text>
+  <!-- |+> -->
+  <rect x="280" y="155" width="100" height="50" rx="10" fill="#1E2640" stroke="#34D399" stroke-width="1.5"/>
+  <text x="330" y="185" text-anchor="middle" font-size="18" fill="#34D399" font-weight="bold">|+⟩</text>
+  <text x="330" y="225" class="desc" text-anchor="middle" fill="#34D399">= (|0⟩+|1⟩)/√2</text>
+  <!-- |-> -->
+  <rect x="405" y="155" width="100" height="50" rx="10" fill="#1E2640" stroke="#F472B6" stroke-width="1.5"/>
+  <text x="455" y="185" text-anchor="middle" font-size="18" fill="#F472B6" font-weight="bold">|-⟩</text>
+  <text x="455" y="225" class="desc" text-anchor="middle" fill="#F472B6">= (|0⟩-|1⟩)/√2</text>
+  <!-- Multi-qubit -->
+  <text x="260" y="258" class="label" text-anchor="middle">2 qubits : |00⟩  |01⟩  |10⟩  |11⟩ — n qubits : 2ⁿ etats de base</text>
+  <text x="260" y="275" class="label" text-anchor="middle" font-size="11">Inventee par Paul Dirac (1902-1984), prix Nobel de physique 1933</text>
+</svg>
