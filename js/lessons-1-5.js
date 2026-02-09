@@ -41,6 +41,12 @@ LESSONS_CONTENT[1] = {
         </div>
 
         <h2>💻 Ordinateur classique vs Ordinateur quantique</h2>
+
+        <div class="illustration-box">
+            <img src="img/classical-vs-quantum.svg" alt="Comparaison informatique classique vs quantique" style="width:100%;max-width:580px;border-radius:12px;">
+            <span class="illustration-caption">Les deux types d'informatique sont complementaires : le classique pour le quotidien, le quantique pour les problemes impossibles</span>
+        </div>
+
         <p>
             L'ordinateur que tu utilises tous les jours&nbsp;&mdash;&nbsp;ton t&eacute;l&eacute;phone, ton PC, ta console&nbsp;&mdash;&nbsp;est
             un <strong>ordinateur classique</strong>. Il fonctionne avec des <strong>bits</strong>&nbsp;:

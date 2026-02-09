@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 420" fill="none">
+  <style>
+    text { font-family: 'Nunito', sans-serif; fill: #F0F4FF; }
+    .label { font-size: 11px; fill: #94A3B8; }
+    .title { font-size: 14px; fill: #F0F4FF; font-weight: bold; }
+    .header { font-size: 15px; font-weight: bold; }
+    .val { font-size: 12px; font-weight: bold; }
+    .code { font-family: 'JetBrains Mono', monospace; }
+  </style>
+
+  <text x="290" y="22" class="title" text-anchor="middle">Informatique classique vs quantique</text>
+
+  <!-- Column headers -->
+  <rect x="165" y="35" width="190" height="36" rx="8" fill="#1E2640" stroke="#EF4444" stroke-width="2"/>
+  <text x="260" y="58" class="header" text-anchor="middle" fill="#EF4444">🖥️ Classique</text>
+
+  <rect x="375" y="35" width="190" height="36" rx="8" fill="#1E2640" stroke="#00D4FF" stroke-width="2"/>
+  <text x="470" y="58" class="header" text-anchor="middle" fill="#00D4FF">⚛️ Quantique</text>
+
+  <!-- Row 1: Unite de base -->
+  <rect x="10" y="82" width="145" height="44" rx="6" fill="#1E2640"/>
+  <text x="82" y="100" text-anchor="middle" fill="#FBBF24" font-size="12" font-weight="bold">Unite de base</text>
+  <text x="82" y="116" class="label" text-anchor="middle" font-size="10">L'element fondamental</text>
+
+  <rect x="165" y="82" width="190" height="44" rx="6" fill="rgba(239,68,68,0.06)" stroke="#EF4444" stroke-width="0.5"/>
+  <text x="260" y="100" class="val" text-anchor="middle" fill="#EF4444">Bit</text>
+  <text x="260" y="116" class="label" text-anchor="middle" font-size="10">0 ou 1</text>
+
+  <rect x="375" y="82" width="190" height="44" rx="6" fill="rgba(0,212,255,0.06)" stroke="#00D4FF" stroke-width="0.5"/>
+  <text x="470" y="100" class="val" text-anchor="middle" fill="#00D4FF">Qubit</text>
+  <text x="470" y="116" class="label" text-anchor="middle" font-size="10">0, 1, ou les deux a la fois !</text>
+
+  <!-- Row 2: Traitement -->
+  <rect x="10" y="136" width="145" height="44" rx="6" fill="#1E2640"/>
+  <text x="82" y="154" text-anchor="middle" fill="#FBBF24" font-size="12" font-weight="bold">Traitement</text>
+  <text x="82" y="170" class="label" text-anchor="middle" font-size="10">Comment il calcule</text>
+
+  <rect x="165" y="136" width="190" height="44" rx="6" fill="rgba(239,68,68,0.06)" stroke="#EF4444" stroke-width="0.5"/>
+  <text x="260" y="154" class="val" text-anchor="middle" fill="#EF4444">Sequentiel</text>
+  <text x="260" y="170" class="label" text-anchor="middle" font-size="10">Un calcul apres l'autre</text>
+
+  <rect x="375" y="136" width="190" height="44" rx="6" fill="rgba(0,212,255,0.06)" stroke="#00D4FF" stroke-width="0.5"/>
+  <text x="470" y="154" class="val" text-anchor="middle" fill="#00D4FF">Parallele massif</text>
+  <text x="470" y="170" class="label" text-anchor="middle" font-size="10">Tous les calculs en meme temps</text>
+
+  <!-- Row 3: Puissance -->
+  <rect x="10" y="190" width="145" height="44" rx="6" fill="#1E2640"/>
+  <text x="82" y="208" text-anchor="middle" fill="#FBBF24" font-size="12" font-weight="bold">Puissance</text>
+  <text x="82" y="224" class="label" text-anchor="middle" font-size="10">Avec n unites</text>
+
+  <rect x="165" y="190" width="190" height="44" rx="6" fill="rgba(239,68,68,0.06)" stroke="#EF4444" stroke-width="0.5"/>
+  <text x="260" y="208" class="val code" text-anchor="middle" fill="#EF4444">n bits = n etats</text>
+  <text x="260" y="224" class="label" text-anchor="middle" font-size="10">Croissance lineaire</text>
+
+  <rect x="375" y="190" width="190" height="44" rx="6" fill="rgba(0,212,255,0.06)" stroke="#00D4FF" stroke-width="0.5"/>
+  <text x="470" y="208" class="val code" text-anchor="middle" fill="#00D4FF">n qubits = 2ⁿ etats</text>
+  <text x="470" y="224" class="label" text-anchor="middle" font-size="10">Croissance exponentielle !</text>
+
+  <!-- Row 4: Environnement -->
+  <rect x="10" y="244" width="145" height="44" rx="6" fill="#1E2640"/>
+  <text x="82" y="262" text-anchor="middle" fill="#FBBF24" font-size="12" font-weight="bold">Environnement</text>
+  <text x="82" y="278" class="label" text-anchor="middle" font-size="10">Conditions de travail</text>
+
+  <rect x="165" y="244" width="190" height="44" rx="6" fill="rgba(239,68,68,0.06)" stroke="#EF4444" stroke-width="0.5"/>
+  <text x="260" y="262" class="val" text-anchor="middle" fill="#EF4444">Temperature ambiante</text>
+  <text x="260" y="278" class="label" text-anchor="middle" font-size="10">Fonctionne partout 🏠</text>
+
+  <rect x="375" y="244" width="190" height="44" rx="6" fill="rgba(0,212,255,0.06)" stroke="#00D4FF" stroke-width="0.5"/>
+  <text x="470" y="262" class="val" text-anchor="middle" fill="#00D4FF">Proche du zero absolu</text>
+  <text x="470" y="278" class="label" text-anchor="middle" font-size="10">-273°C (plus froid que l'espace) 🥶</text>
+
+  <!-- Row 5: Erreurs -->
+  <rect x="10" y="298" width="145" height="44" rx="6" fill="#1E2640"/>
+  <text x="82" y="316" text-anchor="middle" fill="#FBBF24" font-size="12" font-weight="bold">Fiabilite</text>
+  <text x="82" y="332" class="label" text-anchor="middle" font-size="10">Taux d'erreur</text>
+
+  <rect x="165" y="298" width="190" height="44" rx="6" fill="rgba(239,68,68,0.06)" stroke="#EF4444" stroke-width="0.5"/>
+  <text x="260" y="316" class="val" text-anchor="middle" fill="#EF4444">Quasi parfait</text>
+  <text x="260" y="332" class="label" text-anchor="middle" font-size="10">1 erreur sur 10¹⁵ operations</text>
+
+  <rect x="375" y="298" width="190" height="44" rx="6" fill="rgba(0,212,255,0.06)" stroke="#00D4FF" stroke-width="0.5"/>
+  <text x="470" y="316" class="val" text-anchor="middle" fill="#00D4FF">Fragile</text>
+  <text x="470" y="332" class="label" text-anchor="middle" font-size="10">1 erreur sur 10³ operations</text>
+
+  <!-- Row 6: Utilisation -->
+  <rect x="10" y="352" width="145" height="44" rx="6" fill="#1E2640"/>
+  <text x="82" y="370" text-anchor="middle" fill="#FBBF24" font-size="12" font-weight="bold">Ideal pour</text>
+  <text x="82" y="386" class="label" text-anchor="middle" font-size="10">Cas d'usage</text>
+
+  <rect x="165" y="352" width="190" height="44" rx="6" fill="rgba(239,68,68,0.06)" stroke="#EF4444" stroke-width="0.5"/>
+  <text x="260" y="368" class="val" text-anchor="middle" fill="#EF4444">Taches du quotidien</text>
+  <text x="260" y="384" class="label" text-anchor="middle" font-size="10">Web, jeux, bureautique, IA</text>
+
+  <rect x="375" y="352" width="190" height="44" rx="6" fill="rgba(0,212,255,0.06)" stroke="#00D4FF" stroke-width="0.5"/>
+  <text x="470" y="368" class="val" text-anchor="middle" fill="#00D4FF">Problemes complexes</text>
+  <text x="470" y="384" class="label" text-anchor="middle" font-size="10">Crypto, molecules, optimisation</text>
+
+  <!-- Bottom note -->
+  <rect x="90" y="405" width="400" height="12" rx="4" fill="none"/>
+  <text x="290" y="415" class="label" text-anchor="middle" font-size="10">Ils ne se remplacent pas : ils sont complementaires !</text>
+</svg>
